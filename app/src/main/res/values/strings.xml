@@ -1,0 +1,20 @@
+<resources>
+    <!-- Your existing string resources (like app_name) will be here -->
+    <string name="app_name">NavigationUIDemo2</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Add these new string resources -->
+    <string name="total_tenants">Total Tenants: %d</string>
+    <string name="total_rent">Total Rent Collected: %d</string>
+
+    <!-- Add any other strings your app uses -->
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_add_tenant">Add Tenant</string>
+    <string name="nav_view_properties">View Properties</string>
+    <string name="nav_logout">Logout</string>
+    <string name="nav_share">Share</string>
+    <string name="nav_send">Send</string>
+    <string name="nav_settings">Settings</string>
+</resources>
